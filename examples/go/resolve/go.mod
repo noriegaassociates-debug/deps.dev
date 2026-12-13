@@ -1,6 +1,6 @@
 module github.com/google/deps.dev/examples/go/resolve
 
-go 1.24.0
+go 1.25.0
 
 replace (
 	deps.dev/util/maven => ../../../util/maven
@@ -17,9 +17,9 @@ require (
 require (
 	deps.dev/util/maven v0.0.0-20241203055422-1ee2cd4be494 // indirect
 	deps.dev/util/semver v0.0.0-20241230231135-52b7655a522f // indirect
-	golang.org/x/net v0.49.0 // indirect
-	golang.org/x/sys v0.40.0 // indirect
-	golang.org/x/text v0.33.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	google.golang.org/genproto v0.0.0-20230410155749-daa745c078e1 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 )
